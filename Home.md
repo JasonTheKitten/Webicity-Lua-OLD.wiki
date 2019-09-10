@@ -1,4 +1,1 @@
-Welcome to the Webicity wiki!
-Webicity is a web browser for computercraft!
-
-Webicity is maintained by EveryOS and IHack
+Webicity is under construction, and is maintained by EveryOS and IHack
